@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --radius: 18px; }
+html, body { height: 100%; }
+.section { @apply py-16 md:py-20; }
+.h1 { @apply text-5xl md:text-6xl font-extrabold tracking-tight; }
+.h2 { @apply text-3xl md:text-4xl font-bold; }
+.lead { @apply text-lg text-gray-700 dark:text-gray-300; }
+.card { @apply rounded-3xl border border-gray-200/60 dark:border-gray-800/60 bg-white/70 dark:bg-gray-900/50 backdrop-blur; }
+.btn-pill { @apply rounded-full px-6 py-3 font-semibold; }
+.text-muted { @apply text-gray-600 dark:text-gray-400; }
+.separator { @apply h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent dark:via-gray-800; }
+.gold { color: #d4af37; }
+.gold-bg { background-color: #d4af37; }
+.shadow-elite { box-shadow: 0 30px 80px -20px rgba(0,0,0,.25); }
