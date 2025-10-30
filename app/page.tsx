@@ -1,6 +1,7 @@
 
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
@@ -65,7 +66,21 @@ export default function Page() {
       {/* NAV */}
       <nav className="sticky top-0 z-40 backdrop-blur bg-white/80 dark:bg-gray-900/80 border-b border-gray-200 dark:border-gray-800">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <a href="#home" className="font-semibold text-brand-800 dark:text-brand-100">Nirpeksh Nandan</a>
+          <a href="#home" className="font-semibold text-brand-800 dark:text-brand-100">
+            <span className="flex items-center gap-3">
+              <span className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-gray-200 bg-white/95 shadow-md dark:border-gray-700 dark:bg-gray-900/95">
+                <Image
+                  src="/Logo.png"
+                  alt="Nirpeksh Consulting logo"
+                  width={42}
+                  height={42}
+                  className="h-10 w-10 object-contain"
+                  priority
+                />
+              </span>
+              <span>Nirpeksh Nandan</span>
+            </span>
+          </a>
           <div className="hidden md:flex items-center gap-5 text-sm">
             <a href="#about" className="hover:text-brand-700 dark:hover:text-brand-100">About</a>
             <a href="#offerings" className="hover:text-brand-700 dark:hover:text-brand-100">Offerings</a>
